@@ -1,0 +1,25 @@
+Initial state: A leaf from a salad green has been obtained for testing.
+
+Stage 1: DNA extraction from a leaf disc
+
+(1) Use a single-hole punch to cut a disc from the leaf. Mark the sample ID on the body of a 1.2 mL centrifuge tube, then use forceps to place the leaf disc inside.
+
+(2) Add 100 µL of Extraction Solution from the Extract-N-Amp Plant PCR Kit to the centrifuge tube so that it covers the leaf disc. Close the cap tightly and heat the tube in a water bath at 95°C for 10 min. When heating is complete, remove the tube and place it in a centrifuge tube rack.
+
+(3) Open the centrifuge tube and add 100 µL of Dilution Solution from the kit. Close the cap tightly and mix on a vortex mixer. The liquid in the tube is the leaf-disc DNA extract.
+
+(4) Store the centrifuge tube in a refrigerator at 5°C.
+
+Stage 2: Multiplex rbcL PCR
+
+(5) Prepare two 0.2 mL PCR tubes. Mark the sample ID on the body of one tube and label the body of the other as the negative control. Remove the refrigerated centrifuge tube and place it in a cooling rack.
+
+(6) Add the following to the sample PCR tube in order: 4 µL of nuclease-free water, 10 µL of PCR ReadyMix, 1 µL of 1.0 µM rbcLa forward/reverse primer mix, and 1 µL of 1.0 µM plant internal control forward/reverse primer mix. Transfer 4 µL of the leaf-disc DNA extract from the centrifuge tube into the sample PCR tube. Mix gently by pipetting up and down and close the cap tightly. The total reaction volume is 20 µL.
+
+(7) Add the following to the negative control tube in order: 4 µL of nuclease-free water, 10 µL of PCR ReadyMix, 1 µL of 1.0 µM rbcLa forward/reverse primer mix, and 1 µL of 1.0 µM plant internal control forward/reverse primer mix. Add another 4 µL of nuclease-free water. Mix gently by pipetting up and down and close the cap tightly. The total reaction volume is 20 µL.
+
+(8) Place the sample PCR tube and the negative control tube in the centrifuge and spin at 10,000 rpm for 2 min. Remove both PCR tubes when centrifugation is complete.
+
+(9) Place the two PCR tubes into separate wells of the thermal cycler block and close the heated lid. Program an initial hold at 94°C for 3 min, followed by 30 cycles of 94°C, 62°C, and 72°C for 30 s each, in that order. After the cycles, program a final extension at 72°C for 10 min. Start the thermal cycler once the program has been set.
+
+(10) Wait for the thermal cycler run to finish. Open the heated lid, remove the sample PCR tube and the negative control tube in that order, and place them in a PCR tube rack.

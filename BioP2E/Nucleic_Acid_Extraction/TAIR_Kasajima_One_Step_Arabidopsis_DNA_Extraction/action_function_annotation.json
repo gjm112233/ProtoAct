@@ -1,0 +1,59 @@
+{
+  "stages": [
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "one 3–5mg fresh Arabidopsis leaf sample, 1.5mL centrifuge tube, extraction buffer premixed from Edwards solution and TE buffer at a 1:9 volume ratio"}
+      ],
+      "subtasks": [
+        {"action": "pick_and_place", "object": "Arabidopsis leaf sample", "place": "centrifuge tube"},
+        {"action": "aspirate", "object": "extraction buffer", "amount": "200μL"},
+        {"action": "dispense", "place": "centrifuge tube", "amount": "200μL"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "plastic grinding rod"}
+      ],
+      "subtasks": [
+        {"action": "grind_tissue", "target": "leaf sample against the centrifuge tube wall", "tool": "plastic grinding rod", "container": "centrifuge tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the liquid in the centrifuge tube is transparent green, leaf debris is visible"}
+      ],
+      "subtasks": [
+        {"action": "close_lid", "object": "centrifuge tube"},
+        {"action": "put_into_centrifuge", "object": "centrifuge tube"},
+        {"action": "set_centrifuge", "speed": "14000r/min", "time": "5min"},
+        {"action": "start_device", "device": "centrifuge"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "5min", "device": "centrifuge"},
+        {"type": "resource_ready", "prepare": "clean microcentrifuge tube as the storage tube"}
+      ],
+      "subtasks": [
+        {"action": "take_out_centrifuge", "object": "centrifuge tube"},
+        {"action": "open_lid", "object": "centrifuge tube"},
+        {"action": "replace_pipette_tip"},
+        {"action": "transfer_liquid", "source": "supernatant in centrifuge tube", "target": "storage tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the supernatant has been transferred to the storage tube"}
+      ],
+      "subtasks": [
+        {"action": "close_lid", "object": "storage tube"},
+        {"action": "put_into_device", "device": "refrigerator", "object": "storage tube"},
+        {"action": "set_device", "device": "refrigerator", "temp": "-20℃"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+Initial state: A plant leaf has been selected for testing.
+
+Stage 1: DNA extraction from the plant leaf
+
+(1) Use a 0.2 mL PCR tube as the extraction tube. Mark the sample ID near the top of the tube body and add 50 µL of DPX buffer to the extraction tube.
+
+(2) Place the leaf over the opening of the extraction tube. Close the cap to pinch off a small piece of the leaf between the cap and the rim. Keep the cap closed while removing the rest of the leaf from outside the tube, leaving the trapped tissue inside.
+
+(3) Open the extraction tube. Use a pipette tip to crush and grind the leaf tissue in the DPX buffer until the tissue is visibly broken up and the liquid becomes green or cloudy. Close the extraction tube cap tightly after grinding.
+
+(4) Place the extraction tube in a water bath and heat it at 95°C for 10 min. When heating is complete, remove the extraction tube and place it in a tube rack. The liquid in the tube is the plant DNA extract.
+
+Stage 2: PCR amplification of plant DNA
+
+(5) Use another 0.2 mL PCR tube as the reaction tube. Mark the sample ID near the top of the tube body.
+
+(6) Add 18 µL of Plant Lab primer mix and then 5 µL of 5× EZ PCR Master Mix to the reaction tube. Open the extraction tube, aspirate 2 µL of plant DNA extract, and dispense it into the reaction tube. The total reaction volume is 25 µL.
+
+(7) Close the reaction tube cap tightly and gently shake the tube to mix the contents.
+
+(8) Place the reaction tube in a well of the thermal cycler block and close the heated lid. Program the thermal cycler for an initial hold at 94°C for 60 s, followed by 30 cycles of 94°C, 58°C, and 72°C for 15 s each, in that order. After the cycles, program a final extension at 72°C for 60 s. Start the thermal cycler once the program has been set.
+
+(9) Wait for the thermal cycler to indicate that the run is complete. Open the heated lid, remove the reaction tube, and place it in a PCR tube rack.

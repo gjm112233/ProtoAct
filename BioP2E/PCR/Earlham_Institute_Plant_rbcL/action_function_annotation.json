@@ -1,0 +1,151 @@
+{
+  "stages": [
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "one plant leaf to be tested, 1.5mL centrifuge tube, 10% Chelex solution, marker"}
+      ],
+      "subtasks": [
+        {"action": "aspirate", "object": "10% Chelex solution", "amount": "100μL"},
+        {"action": "dispense", "place": "1.5mL centrifuge tube", "amount": "100μL"},
+        {"action": "label_object", "object": "1.5mL centrifuge tube cap", "text": "sample ID"},
+        {"action": "label_object", "object": "1.5mL centrifuge tube body", "text": "sample ID"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "plastic tray, 200μL pipette tip, plastic pestle"}
+      ],
+      "subtasks": [
+        {"action": "pick_and_place", "object": "plant leaf", "place": "plastic tray"},
+        {"action": "cut_in_piece", "target": "one small semicircular piece of the plant leaf", "tool": "wide end of the 200μL pipette tip"},
+        {"action": "transfer", "object": "small semicircular leaf piece", "source": "plastic tray", "target": "1.5mL centrifuge tube"},
+        {"action": "grind_tissue", "target": "leaf piece", "tool": "plastic pestle", "container": "1.5mL centrifuge tube"},
+        {"action": "close_lid", "object": "1.5mL centrifuge tube"},
+        {"action": "put_into_device", "device": "water bath", "object": "1.5mL centrifuge tube"},
+        {"action": "set_device", "device": "water bath", "temp": "90℃", "time": "10min"},
+        {"action": "start_device", "device": "water bath"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "10min", "device": "water bath"}
+      ],
+      "subtasks": [
+        {"action": "take_out_device", "device": "water bath", "object": "1.5mL centrifuge tube"},
+        {"action": "put_into_centrifuge", "object": "1.5mL centrifuge tube"},
+        {"action": "set_centrifuge", "speed": "10000r/min", "time": "2min"},
+        {"action": "start_device", "device": "centrifuge"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "2min", "device": "centrifuge"}
+      ],
+      "subtasks": [
+        {"action": "take_out_centrifuge", "object": "1.5mL centrifuge tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "solid debris is visible at the bottom of centrifuge tube, with liquid above it"},
+        {"type": "resource_ready", "prepare": "0.2mL PCR tube, marker, ready-to-use PCR reaction bead, sterile distilled water"}
+      ],
+      "subtasks": [
+        {"action": "label_object", "object": "sample PCR tube body", "text": "sample ID"},
+        {"action": "pick_and_place", "object": "one ready-to-use PCR reaction bead", "place": "sample PCR tube"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "sterile distilled water", "amount": "20μL"},
+        {"action": "dispense", "place": "sample PCR tube", "amount": "20μL"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the reaction bead in sample PCR tube has dissolved"},
+        {"type": "resource_ready", "prepare": "rbcL forward primer, rbcL reverse primer"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "rbcL forward primer", "amount": "1.5μL"},
+        {"action": "dispense", "place": "sample PCR tube", "amount": "1.5μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "rbcL reverse primer", "amount": "1.5μL"},
+        {"action": "dispense", "place": "sample PCR tube", "amount": "1.5μL"},
+        {"action": "open_lid", "object": "1.5mL centrifuge tube"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "plant DNA-containing supernatant", "amount": "2μL", "source": "1.5mL centrifuge tube"},
+        {"action": "dispense", "place": "sample PCR tube", "amount": "2μL"},
+        {"action": "resuspension", "object": "sample PCR tube"},
+        {"action": "close_lid", "object": "sample PCR tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "another 0.2mL PCR tube, marker, ready-to-use PCR reaction bead, sterile distilled water"}
+      ],
+      "subtasks": [
+        {"action": "label_object", "object": "negative control PCR tube body", "text": "negative control"},
+        {"action": "pick_and_place", "object": "one ready-to-use PCR reaction bead", "place": "negative control PCR tube"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "sterile distilled water", "amount": "20μL"},
+        {"action": "dispense", "place": "negative control PCR tube", "amount": "20μL"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the reaction bead in the negative control PCR tube has dissolved"},
+        {"type": "resource_ready", "prepare": "rbcL forward primer, rbcL reverse primer, sterile distilled water"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "rbcL forward primer", "amount": "1.5μL"},
+        {"action": "dispense", "place": "negative control PCR tube", "amount": "1.5μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "rbcL reverse primer", "amount": "1.5μL"},
+        {"action": "dispense", "place": "negative control PCR tube", "amount": "1.5μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "sterile distilled water", "amount": "2μL"},
+        {"action": "dispense", "place": "negative control PCR tube", "amount": "2μL"},
+        {"action": "resuspension", "object": "negative control PCR tube"},
+        {"action": "close_lid", "object": "negative control PCR tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the contents of the sample PCR tube and negative control PCR tube are mixed, and both caps are closed"},
+        {"type": "resource_ready", "prepare": "PCR machine"}
+      ],
+      "subtasks": [
+        {"action": "put_into_device", "device": "PCR machine", "object": "sample PCR tube"},
+        {"action": "put_into_device", "device": "PCR machine", "object": "negative control PCR tube"},
+        {"action": "close_lid", "object": "PCR machine"},
+        {"action": "set_device", "device": "PCR machine", "temp": "94℃", "time": "60s"},
+        {"action": "set_device", "device": "PCR machine", "temp": "94℃", "time": "15s"},
+        {"action": "set_device", "device": "PCR machine", "temp": "54℃", "time": "15s"},
+        {"action": "set_device", "device": "PCR machine", "temp": "72℃", "time": "30s"},
+        {"action": "repeat", "back": "3", "count": "34"},
+        {"action": "set_device", "device": "PCR machine", "temp": "72℃", "time": "5min"},
+        {"action": "start_device", "device": "PCR machine"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "41min", "device": "PCR machine"},
+        {"type": "resource_ready", "prepare": "PCR tube rack"}
+      ],
+      "subtasks": [
+        {"action": "open_lid", "object": "PCR machine"},
+        {"action": "take_out_device", "device": "PCR machine", "object": "sample PCR tube", "place": "PCR tube rack"},
+        {"action": "take_out_device", "device": "PCR machine", "object": "negative control PCR tube", "place": "PCR tube rack"}
+      ]
+    }
+  ]
+}

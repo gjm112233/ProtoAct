@@ -1,0 +1,58 @@
+Original Procedure:
+Stage 2: rbcL PCR
+
+(6) Label a 0.2 mL PCR tube with the sample ID. Place one ready-to-use PCR bead in the tube and add 20 µL of sterile distilled water to dissolve it.
+
+(7) Add 1.5 µL each of the rbcL forward and reverse primers to the sample PCR tube. Transfer 2 µL of the supernatant from the centrifuge tube into the PCR tube. Mix by pipetting up and down, then close the cap tightly. The total reaction volume is 25 µL.
+
+(8) Label another 0.2 mL PCR tube as the negative control. Place one ready-to-use PCR bead in the tube and add 20 µL of sterile distilled water to dissolve it.
+
+(9) Add 1.5 µL each of the rbcL forward and reverse primers to the negative control tube. Then add 2 µL of sterile distilled water. Mix by pipetting up and down, then close the cap tightly. The total reaction volume is 25 µL.
+
+(10) Place the sample tube and the negative control tube into separate wells of the thermal cycler and close the heated lid. Program the thermal cycler for an initial hold at 94°C for 60 s, followed by 35 cycles of 94°C for 15 s, 54°C for 15 s, and 72°C for 30 s. After the cycles, program a final extension at 72°C for 5 min. Start the thermal cycler once the program has been set.
+
+(11) Wait for the thermal cycler to indicate that the run is complete. Open the heated lid, remove the sample tube and the negative control tube in that order, and place them in a PCR tube rack.
+
+Parsing Result:
+
+Monitor Condition: Solid debris is visible at the bottom of the centrifuge tube, with supernatant containing plant DNA above it. A 0.2 mL PCR tube, a marker, ready-to-use PCR beads, and sterile distilled water are available.
+Subtask 17: Mark the sample ID on the body of the PCR tube.
+Subtask 18: Place one ready-to-use PCR bead in the PCR tube.
+Subtask 19: Replace the pipette tip. Aspirate 20 µL of sterile distilled water and dispense it into the PCR tube.
+
+Monitor Condition: The PCR bead in the sample PCR tube has dissolved. The rbcL forward and reverse primers are available.
+Subtask 20: Replace the pipette tip. Aspirate 1.5 µL of the rbcL forward primer and dispense it into the PCR tube.
+Subtask 21: Replace the pipette tip. Aspirate 1.5 µL of the rbcL reverse primer and dispense it into the PCR tube.
+Subtask 22: Open the centrifuge tube cap.
+Subtask 23: Replace the pipette tip. Aspirate 2 µL of supernatant from the centrifuge tube and dispense it into the PCR tube. Avoid aspirating debris from the bottom.
+Subtask 24: Mix the reaction solution in the PCR tube by pipetting up and down.
+Subtask 25: Close the PCR tube cap tightly.
+
+Monitor Condition: Another 0.2 mL PCR tube, a marker, ready-to-use PCR beads, and sterile distilled water are available.
+Subtask 26: Label the body of the PCR tube as the negative control using the marker.
+Subtask 27: Place one ready-to-use PCR bead in the negative control tube.
+Subtask 28: Replace the pipette tip. Aspirate 20 µL of sterile distilled water and dispense it into the PCR tube.
+
+Monitor Condition: The PCR bead in the negative control tube has dissolved. The rbcL forward primer, reverse primer, and sterile distilled water are available.
+Subtask 29: Replace the pipette tip. Aspirate 1.5 µL of the rbcL forward primer and dispense it into the PCR tube.
+Subtask 30: Replace the pipette tip. Aspirate 1.5 µL of the rbcL reverse primer and dispense it into the PCR tube.
+Subtask 31: Replace the pipette tip. Aspirate 2 µL of sterile distilled water and dispense it into the PCR tube.
+Subtask 32: Mix the reaction solution in the negative control tube by pipetting up and down.
+Subtask 33: Close the negative control tube cap tightly.
+
+Monitor Condition: The contents of the sample PCR tube and the negative control tube have been mixed, and both tubes are tightly capped. A thermal cycler is available.
+Subtask 34: Place the sample PCR tube into a well of the thermal cycler block.
+Subtask 35: Place the negative control tube into another well of the thermal cycler block.
+Subtask 36: Close the heated lid of the thermal cycler.
+Subtask 37: Set the thermal cycler control panel to 94°C for 60 s.
+Subtask 38: Set the thermal cycler control panel to 94°C for 15 s.
+Subtask 39: Set the thermal cycler control panel to 54°C for 15 s.
+Subtask 40: Set the thermal cycler control panel to 72°C for 30 s.
+Subtask 41: Repeat Subtasks 38–40 for a total of 35 cycles.
+Subtask 42: Set the thermal cycler control panel to 72°C for 5 min.
+Subtask 43: Start the thermal cycler.
+
+Monitor Condition: The thermal cycler has completed the 41-min run. A PCR tube rack is available.
+Subtask 44: Open the heated lid of the thermal cycler.
+Subtask 45: Remove the sample PCR tube from the thermal cycler and place it securely in the PCR tube rack.
+Subtask 46: Remove the negative control tube from the thermal cycler and place it securely in the PCR tube rack.

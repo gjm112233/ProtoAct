@@ -1,0 +1,27 @@
+Initial state: A plant leaf has been obtained for testing.
+
+Stage 1: DNA extraction from the plant leaf
+
+(1) Add 100 µL of 10% Chelex solution to a 1.5 mL centrifuge tube. Label the cap and body of the tube with the sample ID.
+
+(2) Place the leaf on a plastic tray. Use the wide end of a 200 µL pipette tip to cut out a small semicircular piece of leaf.
+
+(3) Place the leaf piece in the centrifuge tube and grind it thoroughly in the Chelex solution using a plastic pestle.
+
+(4) Close the centrifuge tube tightly and heat it in a water bath at 90°C for 10 min.
+
+(5) Centrifuge at 10,000 rpm for 2 min to pellet the solid debris. The liquid above the debris is the supernatant containing plant DNA. Avoid disturbing the debris at the bottom when moving the tube.
+
+Stage 2: rbcL PCR
+
+(6) Label a 0.2 mL PCR tube with the sample ID. Place one ready-to-use PCR bead in the tube and add 20 µL of sterile distilled water to dissolve it.
+
+(7) Add 1.5 µL each of the rbcL forward and reverse primers to the sample PCR tube. Transfer 2 µL of the supernatant from the centrifuge tube into the PCR tube. Mix by pipetting up and down, then close the cap tightly. The total reaction volume is 25 µL.
+
+(8) Label another 0.2 mL PCR tube as the negative control. Place one ready-to-use PCR bead in the tube and add 20 µL of sterile distilled water to dissolve it.
+
+(9) Add 1.5 µL each of the rbcL forward and reverse primers to the negative control tube. Then add 2 µL of sterile distilled water. Mix by pipetting up and down, then close the cap tightly. The total reaction volume is 25 µL.
+
+(10) Place the sample tube and the negative control tube into separate wells of the thermal cycler and close the heated lid. Program the thermal cycler for an initial hold at 94°C for 60 s, followed by 35 cycles of 94°C for 15 s, 54°C for 15 s, and 72°C for 30 s. After the cycles, program a final extension at 72°C for 5 min. Start the thermal cycler once the program has been set.
+
+(11) Wait for the thermal cycler to indicate that the run is complete. Open the heated lid, remove the sample tube and the negative control tube in that order, and place them in a PCR tube rack.

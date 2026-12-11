@@ -1,0 +1,15 @@
+Initial state: DNA samples and a DNA ladder are available.
+
+(1) Weigh out 1 g of agarose, place it in a microwave-safe flask, and add 100 mL of 1× TAE buffer. Heat in a microwave oven for 1 min. Remove and gently swirl the flask, then confirm that the agarose has dissolved completely. Set the flask on a workbench to cool for 10 min.
+
+(2) Place the gel casting tray on the casting platform and insert the comb. Add 10 µL of 10,000× GelRed nucleic acid stain to the flask and swirl gently to mix. Pour the solution into the tray.
+
+(3) After the gel has stood for at least 20 min and has fully set, slowly lift the comb straight out. Place the gel and tray together in the electrophoresis tank with the wells near the black negative electrode. Add 1× TAE buffer until it covers the entire gel surface.
+
+(4) On Parafilm, mix 5 µL of the DNA ladder with 1 µL of 6× loading dye. Mix 5 µL of each DNA sample separately with 1 µL of 6× loading dye.
+
+(5) Use a pipette to load 6 µL of the DNA ladder mixture into the first well. Then load 6 µL of each DNA sample mixture into the remaining wells in order, one sample per well.
+
+(6) Close the lid of the electrophoresis tank and connect the electrode leads to their corresponding terminals on the power supply. Set the voltage to 90 V on the control panel, start the run, and run for 90 min.
+
+(7) Turn off the electrophoresis power supply, disconnect the electrode leads, and open the tank lid. Remove the tray and transfer the gel to the imaging platform of the UV gel imager. Close the imaging chamber door and press the capture button on the control panel to acquire a band image.

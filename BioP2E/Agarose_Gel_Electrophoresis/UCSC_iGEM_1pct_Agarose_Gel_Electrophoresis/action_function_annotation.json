@@ -1,0 +1,124 @@
+{
+  "stages": [
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "electronic balance, weighing boat, agarose, microwave-safe flask, graduated cylinder, 1× TBE buffer, microwave oven"}
+      ],
+      "subtasks": [
+        {"action": "weigh", "object": "agarose", "mass": "1g"},
+        {"action": "transfer", "object": "agarose", "source": "weighing boat", "target": "microwave-safe flask"},
+        {"action": "measure_liquid", "liquid": "1× TBE buffer", "volume": "100mL"},
+        {"action": "pour_liquid", "source": "graduated cylinder", "target": "microwave-safe flask"},
+        {"action": "open_lid", "object": "microwave oven"},
+        {"action": "put_into_device", "device": "microwave oven", "object": "microwave-safe flask"},
+        {"action": "close_lid", "object": "microwave oven"},
+        {"action": "set_device", "device": "microwave oven", "time": "60s"},
+        {"action": "start_device", "device": "microwave oven"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "60s", "device": "microwave oven"}
+      ],
+      "subtasks": [
+        {"action": "open_lid", "object": "microwave oven"},
+        {"action": "take_out_device", "device": "microwave oven", "object": "microwave-safe flask"},
+        {"action": "shake", "object": "microwave-safe flask"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the liquid in the flask is clear with no visible agarose particles"}
+      ],
+      "subtasks": [
+        {"action": "pick_and_place", "object": "microwave-safe flask", "place": "workspace"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "5min"},
+        {"type": "resource_ready", "prepare": "gel casting tray, gel comb, SYBR Safe nucleic acid stain"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "SYBR Safe nucleic acid stain", "amount": "3μL"},
+        {"action": "dispense", "place": "microwave-safe flask", "amount": "3μL"},
+        {"action": "shake", "object": "microwave-safe flask"},
+        {"action": "insert_comb"},
+        {"action": "pour_liquid", "source": "microwave-safe flask", "target": "gel casting tray"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "30min"},
+        {"type": "visual_state", "observe": "the agarose gel is completely solidified"},
+        {"type": "resource_ready", "prepare": "electrophoresis tank, 1× TBE buffer"}
+      ],
+      "subtasks": [
+        {"action": "remove_comb"},
+        {"action": "transfer", "object": "gel with casting tray", "source": "workspace", "target": "electrophoresis tank with the gel wells facing the black negative electrode"},
+        {"action": "pour_liquid", "source": "container of 1× TBE buffer", "target": "electrophoresis tank", "until": "liquid covers all gel wells"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the liquid covers all gel wells"},
+        {"type": "resource_ready", "prepare": "1 kb Plus DNA ladder, DNA samples, loading dye, Parafilm sheet"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "1 kb Plus DNA ladder", "amount": "6μL"},
+        {"action": "dispense", "place": "first gel well", "amount": "6μL"},
+        {"action": "pick_and_place", "object": "Parafilm sheet", "place": "flat on the workspace"},
+        {"action": "prepare_gel_samples", "samples": "DNA samples", "sample_volume": "5μL", "dye": "loading dye", "dye_volume": "1μL"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "all DNA sample mixtures have been prepared separately"}
+      ],
+      "subtasks": [
+        {"action": "load_gel_samples", "samples": "DNA sample mixtures", "volume": "6μL"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the DNA ladder and all DNA sample mixtures have been loaded into their respective wells"},
+        {"type": "resource_ready", "prepare": "electrophoresis tank lid, electrophoresis power supply"}
+      ],
+      "subtasks": [
+        {"action": "close_lid", "object": "electrophoresis tank"},
+        {"action": "connect_wire", "wire": "black electrode wire", "port": "black negative terminal of the electrophoresis power supply"},
+        {"action": "connect_wire", "wire": "red electrode wire", "port": "red positive terminal of the electrophoresis power supply"},
+        {"action": "set_device", "device": "electrophoresis power supply", "voltage": "115V"},
+        {"action": "start_device", "device": "electrophoresis power supply"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "bubbles are visible in the buffer through the electrophoresis tank lid"},
+        {"type": "wait_time", "time": "60min", "device": "electrophoresis power supply"},
+        {"type": "resource_ready", "prepare": "gel imager"}
+      ],
+      "subtasks": [
+        {"action": "power_off", "device": "electrophoresis power supply"},
+        {"action": "disconnect_wire", "wire": "black electrode wire", "port": "black negative terminal of the electrophoresis power supply"},
+        {"action": "disconnect_wire", "wire": "red electrode wire", "port": "red positive terminal of the electrophoresis power supply"},
+        {"action": "open_lid", "object": "electrophoresis tank"},
+        {"action": "take_out_device", "device": "electrophoresis tank", "object": "gel with casting tray"},
+        {"action": "open_lid", "object": "gel imager"},
+        {"action": "transfer", "object": "agarose gel", "source": "gel casting tray", "target": "gel imager imaging platform"},
+        {"action": "close_lid", "object": "gel imager"},
+        {"action": "press_button", "device": "gel imager", "button": "capture"}
+      ]
+    }
+  ]
+}

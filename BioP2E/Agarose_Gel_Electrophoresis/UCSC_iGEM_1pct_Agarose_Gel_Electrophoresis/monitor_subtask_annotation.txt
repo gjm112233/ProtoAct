@@ -1,0 +1,59 @@
+Monitor Condition: An electronic balance, a weighing boat, agarose, a microwave-safe flask, a graduated cylinder, 1× TBE buffer, and a microwave oven are available.
+Subtask 1: Weigh out 1 g of agarose using the electronic balance and weighing boat.
+Subtask 2: Pour the agarose from the weighing boat into the microwave-safe flask.
+Subtask 3: Measure 100 mL of 1× TBE buffer with the graduated cylinder.
+Subtask 4: Pour the 1× TBE buffer from the graduated cylinder into the flask.
+Subtask 5: Open the microwave oven door.
+Subtask 6: Place the flask securely in the microwave oven.
+Subtask 7: Close the microwave oven door.
+Subtask 8: Set the heating time to 60 s on the microwave oven control panel.
+Subtask 9: Start the microwave oven.
+
+Monitor Condition: The microwave oven has heated the flask for 60 s.
+Subtask 10: Open the microwave oven door.
+Subtask 11: Remove the flask from the microwave oven.
+Subtask 12: Gently swirl the flask.
+
+Monitor Condition: The liquid in the flask is clear and contains no visible agarose particles.
+Subtask 13: Place the flask securely on the workbench.
+
+Monitor Condition: The flask has cooled for 5 min. SYBR Safe nucleic acid stain, a gel casting tray, and a comb are available.
+Subtask 14: Replace the pipette tip. Aspirate 3 µL of SYBR Safe nucleic acid stain and dispense it into the flask.
+Subtask 15: Gently swirl the flask to mix the stain and the agarose solution.
+Subtask 16: Insert the comb, teeth down, into the slots of the gel casting tray.
+Subtask 17: Slowly pour the agarose solution from the flask into the gel casting tray.
+
+Monitor Condition: The gel has stood for 30 min and is visibly fully set. An electrophoresis tank and 1× TBE buffer are available.
+Subtask 18: Slowly lift the comb straight out of the gel.
+Subtask 19: Place the gel and tray securely in the electrophoresis tank with the wells near the black negative electrode.
+Subtask 20: Slowly pour 1× TBE buffer along the inside wall of the electrophoresis tank until the buffer covers the entire row of wells.
+
+Monitor Condition: The buffer in the electrophoresis tank covers the entire row of wells. 1 kb Plus DNA ladder, DNA samples, loading dye, and Parafilm are available.
+Subtask 21: Replace the pipette tip. Aspirate 6 µL of 1 kb Plus DNA ladder and dispense it into the first well.
+Subtask 22: Lay a sheet of Parafilm flat on the workbench.
+Subtask 23: Replace the pipette tip. Aspirate 5 µL of the current DNA sample and deposit it on an unused spot on the Parafilm.
+Subtask 24: Replace the pipette tip. Aspirate 1 µL of loading dye and add it to the same DNA sample droplet.
+Subtask 25: Gently pipette the droplet up and down on the Parafilm to mix the DNA sample and the dye.
+Subtask 26: Repeat Subtasks 23–25 for each remaining DNA sample, using a new spot on the Parafilm for each sample. Perform N−1 additional repetitions, where N is the number of DNA samples to be tested.
+
+Monitor Condition: The DNA sample mixtures have all been prepared separately.
+Subtask 27: Replace the pipette tip. Aspirate 6 µL of the current DNA sample mixture from the Parafilm and slowly dispense it into an unfilled well.
+Subtask 28: Repeat Subtask 27 for the remaining mixtures in sample order, one sample per well, for N−1 additional repetitions.
+
+Monitor Condition: The DNA sample mixtures have been loaded into their respective wells. The tank lid and an electrophoresis power supply are available.
+Subtask 29: Close the lid of the electrophoresis tank.
+Subtask 30: Connect the black electrode lead to the black negative terminal of the electrophoresis power supply.
+Subtask 31: Connect the red electrode lead to the red positive terminal of the electrophoresis power supply.
+Subtask 32: Set the voltage to 115 V on the power supply control panel.
+Subtask 33: Start the electrophoresis power supply.
+
+Monitor Condition: Bubbles are visible in the buffer through the tank lid. 60 min have elapsed. A gel imager is available.
+Subtask 34: Turn off the electrophoresis power supply.
+Subtask 35: Disconnect the black electrode lead from the electrophoresis power supply.
+Subtask 36: Disconnect the red electrode lead from the electrophoresis power supply.
+Subtask 37: Open the tank lid.
+Subtask 38: Remove the tray from the electrophoresis tank and place it securely on the workbench.
+Subtask 39: Open the imaging chamber door of the gel imager.
+Subtask 40: Transfer the gel carefully from the tray to the imaging platform of the gel imager.
+Subtask 41: Close the imaging chamber door of the gel imager.
+Subtask 42: Press the capture button on the gel imager control panel to acquire an image of the DNA bands.

@@ -1,0 +1,72 @@
+Monitor Condition: A leaf from a salad green is available for testing. A single-hole punch, a 1.2 mL centrifuge tube, a marker, and forceps are available.
+Subtask 1: Use the single-hole punch to cut a disc from the leaf.
+Subtask 2: Mark the sample ID on the body of the 1.2 mL centrifuge tube.
+Subtask 3: Use the forceps to place the leaf disc in the centrifuge tube.
+
+Monitor Condition: The Extraction Solution from the Extract-N-Amp Plant PCR Kit and a water bath are available.
+Subtask 4: Use a pipette to aspirate 100 µL of Extraction Solution from the Extract-N-Amp Plant PCR Kit and dispense it into the centrifuge tube.
+Subtask 5: Gently swirl the centrifuge tube so that the Extraction Solution covers the leaf disc.
+Subtask 6: Close the centrifuge tube cap tightly.
+Subtask 7: Place the centrifuge tube securely in the water bath.
+Subtask 8: Set the water bath temperature to 95°C and the operating time to 10 min.
+Subtask 9: Start the water bath.
+
+Monitor Condition: The water bath has completed its 10-min run. The kit's Dilution Solution, a vortex mixer, and a centrifuge tube rack are available.
+Subtask 10: Remove the centrifuge tube from the water bath and place it securely in the centrifuge tube rack.
+Subtask 11: Open the centrifuge tube cap.
+Subtask 12: Replace the pipette tip. Aspirate 100 µL of the kit's Dilution Solution and dispense it into the centrifuge tube.
+Subtask 13: Close the centrifuge tube cap tightly.
+Subtask 14: Place the centrifuge tube in the vortex mixer.
+Subtask 15: Start the vortex mixer.
+
+Monitor Condition: The vortex mixer has finished running.
+Subtask 16: Remove the centrifuge tube from the vortex mixer and place it in the workspace.
+Subtask 17: Place the centrifuge tube in the refrigerator.
+Subtask 18: Set the refrigerator temperature to 5°C.
+
+Monitor Condition: Two 0.2 mL PCR tubes, a marker, and a cooling rack are available.
+Subtask 19: Mark the sample ID on the body of one PCR tube.
+Subtask 20: Label the body of the other PCR tube as the negative control.
+Subtask 21: Remove the centrifuge tube containing the leaf-disc DNA extract from the refrigerator and place it securely in the cooling rack.
+
+Monitor Condition: The sample PCR tube has been labeled. Nuclease-free water, PCR ReadyMix, 1.0 µM rbcLa forward/reverse primer mix, and 1.0 µM plant internal control forward/reverse primer mix are available.
+Subtask 22: Replace the pipette tip. Aspirate 4 µL of nuclease-free water and dispense it into the sample PCR tube.
+Subtask 23: Replace the pipette tip. Aspirate 10 µL of PCR ReadyMix and dispense it into the sample PCR tube.
+Subtask 24: Replace the pipette tip. Aspirate 1 µL of 1.0 µM rbcLa forward/reverse primer mix and dispense it into the sample PCR tube.
+Subtask 25: Replace the pipette tip. Aspirate 1 µL of 1.0 µM plant internal control forward/reverse primer mix and dispense it into the sample PCR tube.
+Subtask 26: Open the cap of the centrifuge tube in the cooling rack.
+Subtask 27: Replace the pipette tip. Aspirate 4 µL of leaf-disc DNA extract from the centrifuge tube and dispense it into the sample PCR tube.
+Subtask 28: Mix the reaction solution in the sample PCR tube by gently pipetting up and down.
+Subtask 29: Close the sample PCR tube cap tightly.
+
+Monitor Condition: The negative control tube has been labeled. Nuclease-free water, PCR ReadyMix, rbcLa forward/reverse primer mix, and plant internal control forward/reverse primer mix are available.
+Subtask 30: Replace the pipette tip. Aspirate 4 µL of nuclease-free water and dispense it into the negative control tube.
+Subtask 31: Replace the pipette tip. Aspirate 10 µL of PCR ReadyMix and dispense it into the negative control tube.
+Subtask 32: Replace the pipette tip. Aspirate 1 µL of 1.0 µM rbcLa forward/reverse primer mix and dispense it into the negative control tube.
+Subtask 33: Replace the pipette tip. Aspirate 1 µL of 1.0 µM plant internal control forward/reverse primer mix and dispense it into the negative control tube.
+Subtask 34: Replace the pipette tip. Aspirate another 4 µL of nuclease-free water and dispense it into the negative control tube.
+Subtask 35: Mix the reaction solution in the negative control tube by gently pipetting up and down.
+Subtask 36: Close the negative control tube cap tightly.
+Subtask 37: Place the sample PCR tube in a rotor slot in the centrifuge.
+Subtask 38: Place the negative control tube in another rotor slot in the centrifuge.
+Subtask 39: Set the centrifuge to 10,000 rpm for 2 min using the control panel.
+Subtask 40: Start the centrifuge.
+
+Monitor Condition: The centrifuge has completed the 2-min run. A thermal cycler is available.
+Subtask 41: Remove the sample PCR tube from the centrifuge and place it securely in the workspace.
+Subtask 42: Remove the negative control tube from the centrifuge and place it securely in the workspace.
+Subtask 43: Place the sample PCR tube in a well of the thermal cycler block.
+Subtask 44: Place the negative control tube in another well of the thermal cycler block.
+Subtask 45: Close the heated lid of the thermal cycler.
+Subtask 46: Set the thermal cycler control panel to 94°C for 3 min.
+Subtask 47: Set the thermal cycler control panel to 94°C for 30 s.
+Subtask 48: Set the thermal cycler control panel to 62°C for 30 s.
+Subtask 49: Set the thermal cycler control panel to 72°C for 30 s.
+Subtask 50: Repeat Subtasks 47–49 for a total of 30 cycles.
+Subtask 51: Set the thermal cycler control panel to 72°C for 10 min.
+Subtask 52: Start the thermal cycler.
+
+Monitor Condition: The thermal cycler has completed the 58-min run. A PCR tube rack is available.
+Subtask 53: Open the heated lid of the thermal cycler.
+Subtask 54: Remove the sample PCR tube from the thermal cycler and place it securely in the PCR tube rack.
+Subtask 55: Remove the negative control tube from the thermal cycler and place it securely in the PCR tube rack.

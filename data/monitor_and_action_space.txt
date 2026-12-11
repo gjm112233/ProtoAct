@@ -13,14 +13,14 @@ Monitoring Condition Set
     device: device associated with the waiting period (optional)
 
 3. visual_state
-- Description: Represents a visually observable condition or phenomenon that must be confirmed before subsequent actions can proceed.
+- Description: Represents a visually observable condition that must be confirmed before subsequent actions can proceed.
 - Parameters:
     observe: visually observed condition or phenomenon
 
 4. resource_ready
 - Description: Represents the resources that must be prepared before subsequent actions can proceed.
 - Parameters:
-    prepare: prepared resources, such as containers, devices, instruments, or solutions
+    prepare: prepared resources, such as containers, equipment, tools, or solutions
 
 
 Action Primitive Set
@@ -34,23 +34,62 @@ General Operations
     place: destination location where the object is placed
 
 2. transfer
-- Description: Move a non-liquid object or container from a source location to a target location.
+- Description: Move an object from a source location to a target location.
 - Parameters:
-    object: object or container to be moved,
+    object: object to be moved,
     source: original location of the object,
-    target: destination location of the object
+    target: destination location of the object,
+    tool: transfer tool specified in the original protocol (optional; defaults to the robot gripper and is normally omitted unless explicitly specified)
 
 3. repeat
 - Description: Repeat a previously executed sequence of actions.
 - Parameters:
-    back: most recent action to which execution should return before replaying the action sequence,
-    count: number of additional repetitions
-    (Note: Set 'count' to one less than the total number of repetitions specified in the original protocol. For example, if the protocol requires the sequence to be performed three times in total, set count to 2 because the sequence has already been executed once when the repeat action is reached.)
+    back: an action name or a positive integer. For an action name, begin the repeated sequence at the most recent occurrence of that action. For a positive integer, count backward that many actions from the repeat entry. For example, a value of 3 repeats the three actions immediately preceding repeat,
+    count: number of additional repetitions after the first execution. For example, to perform the sequence three times in total, set count to 2
 
 4. shake
 - Description: Shake or gently swirl a specified object or container.
 - Parameters:
     object: object or container to be shaken or swirled
+
+5. label_object
+- Description: Write a label on a specified object.
+- Parameters:
+    object: object to be labeled,
+    text: label text, such as a sample ID or a negative control label
+
+6. open_lid
+- Description: Open the lid of a specified container or device.
+- Parameters:
+    object: container or device whose lid is opened
+
+7. close_lid
+- Description: Close and secure the lid of a specified container or device.
+- Parameters:
+    object: container or device whose lid is closed
+
+8. grind_tissue
+- Description: Crush and grind tissue using a specified tool.
+- Parameters:
+    target: tissue to be ground,
+    tool: tool used for grinding,
+    container: container holding the tissue during grinding
+
+9. insert_comb
+- Description: Insert the comb, teeth down, into the slots of the gel casting tray.
+- Parameters:
+    None
+
+10. remove_comb
+- Description: Slowly lift the comb straight out of the solidified gel in the current casting tray.
+- Parameters:
+    None
+
+11. weigh
+- Description: Use an electronic balance and a weighing boat to weigh out a specified mass of material.
+- Parameters:
+    object: material to be weighed,
+    mass: target mass, including the unit
 
 
 Liquid-Handling Operations
@@ -59,29 +98,48 @@ Liquid-Handling Operations
 - Description: Aspirate a specified liquid using a pipette.
 - Parameters:
     object: liquid or solution to be aspirated,
-    amount: volume of liquid to be aspirated (mL)
+    amount: volume to aspirate, including the unit,
+    source: container holding the liquid (optional)
 
 2. dispense
-- Description: Dispense aspirated liquid into a specified receiving container using a pipette.
+- Description: Dispense liquid using a pipette.
 - Parameters:
-    place: container receiving the liquid,
-    amount: volume of liquid to be dispensed (mL)
+    place: destination container,
+    amount: volume to dispense, including the unit
 
 3. transfer_liquid
-- Description: Transfer liquid from a source container to a target container using a pipette as a single liquid-transfer operation.
+- Description: Transfer liquid from a source container to a target container using a pipette.
 - Parameters:
     source: container from which the liquid is aspirated,
     target: container into which the liquid is dispensed
 
 4. discard_supernatant
-- Description: Aspirate the supernatant from a specified container and dispense it into a waste container using a pipette.
+- Description: Aspirate the supernatant with a pipette and dispense it into a waste container.
 - Parameters:
     object: container from which the supernatant is removed
 
 5. discard_medium
-- Description: Aspirate culture medium from a specified culture container and dispense it into a waste container using a pipette.
+- Description: Aspirate culture medium from a culture container with a pipette and dispense it into a waste container.
 - Parameters:
-    object: culture container from which the culture medium is removed
+    object: culture container from which the medium is removed
+
+6. replace_pipette_tip
+- Description: Fit the pipette with a new tip.
+- Parameters:
+    None
+
+7. measure_liquid
+- Description: Measure a specified volume of liquid with a graduated cylinder and leave the measured liquid in the cylinder.
+- Parameters:
+    liquid: liquid to be measured,
+    volume: target volume, including the unit
+
+8. pour_liquid
+- Description: Slowly pour liquid from the source container into the target container. If a liquid-level endpoint is specified, pour along the inner wall of the target container and stop when the liquid reaches the endpoint.
+- Parameters:
+    source: source container,
+    target: destination container,
+    until: condition for stopping the pour (optional)
 
 
 Device Operations
@@ -89,14 +147,14 @@ Device Operations
 (For frequently used laboratory devices with standardized operating procedures, such as centrifuges and incubators, dedicated device action primitives are defined. General device action primitives are used for less frequently used or general-purpose devices.)
 
 1. put_into_centrifuge
-- Description: Place a centrifuge tube into a rotor slot of the centrifuge.
+- Description: Place a sample tube into a rotor slot of the centrifuge.
 - Parameters:
-    object: centrifuge tube to be placed into the centrifuge
+    object: sample tube to be placed into the centrifuge
 
 2. take_out_centrifuge
-- Description: Remove a centrifuge tube from the centrifuge and secure it in the designated workspace.
+- Description: Remove a sample tube from the centrifuge and place it securely in the workspace.
 - Parameters:
-    object: centrifuge tube to be removed from the centrifuge
+    object: sample tube to be removed from the centrifuge
 
 3. set_centrifuge
 - Description: Set the operating parameters of the centrifuge.
@@ -107,14 +165,14 @@ Device Operations
     (Note: Specify either 'force' or 'speed', but not both.)
 
 4. put_into_incubator
-- Description: Place a specified culture container into the incubator.
+- Description: Place a specified culture vessel into the incubator.
 - Parameters:
-    object: culture container to be placed into the incubator
+    object: culture vessel to be placed into the incubator
 
 5. take_out_incubator
-- Description: Remove a specified culture container from the incubator and place it steadily in the designated workspace.
+- Description: Remove a specified culture vessel from the incubator and place it securely on the workbench.
 - Parameters:
-    object: culture container to be removed from the incubator
+    object: culture vessel to be removed from the incubator
 
 6. set_incubator
 - Description: Set the incubator parameters and begin incubation.
@@ -131,7 +189,7 @@ Device Operations
 - Description: Set the operating parameters of a specified device.
 - Parameters:
     device: device to be configured,
-    params: device-specific parameters. Determine the parameter names according to the device and protocol. Do not use params as a literal key; instead, use each required parameter name directly as a key.
+    params: device-specific settings. Choose the parameter names according to the device and protocol. Use each setting name directly as a key and omit the literal 'params' key
 
 9. put_into_device
 - Description: Place a specified object into a specified device.
@@ -140,78 +198,120 @@ Device Operations
     object: object to be placed into the device
 
 10. take_out_device
-- Description: Remove a specified object from a specified device and place it steadily in the designated workspace.
+- Description: Remove a specified object from a specified device and place it securely.
 - Parameters:
     device: device from which the object is removed,
-    object: object to be removed
+    object: object to be removed,
+    place: location where the removed object is placed (optional; defaults to 'workspace' and is normally omitted unless a different location is explicitly specified)
+
+11. connect_wire
+- Description: Connect a wire to the specified terminal.
+- Parameters:
+    wire: wire to be connected,
+    port: terminal to which the wire is connected
+
+12. disconnect_wire
+- Description: Disconnect a wire from the specified terminal.
+- Parameters:
+    wire: wire to be disconnected,
+    port: terminal from which the wire is disconnected
+
+13. power_off
+- Description: Turn off the power to a specified device.
+- Parameters:
+    device: device to be powered off
+
+14. press_button
+- Description: Press a specified button on a device control panel.
+- Parameters:
+    device: device whose button is pressed,
+    button: name of the button
 
 
 Coarse-Grained Biological Operations
 
+(These primitives represent complex sequences of operations that recur across protocols. For example, solution dilution can be expressed as a series of basic actions, but it often requires calculations and reasoning. This can lead to calculation errors or different action sequences for the same operation. A single coarse-grained primitive provides a consistent representation for such operations.)
+
 1. resuspension
-- Description: Insert the pipette tip below the liquid surface and slowly pipette up and down 3-5 times to resuspend the cells.
+- Description: Insert the pipette tip below the liquid surface and slowly pipette up and down 3–5 times to resuspend the cells.
 - Parameters:
     object: container in which the cells are to be resuspended
 
 2. microscopic_observe
-- Description: Observe a specified culture container containing cells or tissue under a microscope.
+- Description: Observe a specified object under a microscope.
 - Parameters:
-    object: culture container containing cells or tissue to be observed
+    object: object to be observed
 
 3. cell_dilution
-- Description: Dilute a cell suspension to a specified target cell density.
+- Description: Dilute a cell suspension to a target cell density.
 - Parameters:
     target: container holding the cell suspension to be diluted,
     diluent: solution used to dilute the cell suspension,
     density: target cell density (cells/mL)
 
 4. cell_storage
-- Description: Aliquot a cell suspension into storage containers for preservation.
+- Description: Aliquot a cell suspension for storage.
 - Parameters:
     source: container holding the cell suspension,
     container: destination storage container,
-    volume: volume of cell suspension dispensed into each storage container
+    volume: volume of cell suspension dispensed into each container
 
 5. cell_seed
-- Description: Seed a cell suspension into a culture container or culture plate for subsequent culture.
+- Description: Seed cells for subsequent culture.
 - Parameters:
     source: container holding the cell suspension,
     plate: destination culture container or culture plate,
-    volume: volume of cell suspension seeded into each culture container or, for a multiwell plate, into each well
+    volume: volume of cell suspension seeded into each container or, for a multiwell plate, into each well
 
 6. gradient_dilution
-- Description: Prepare a series of test-substance concentrations by serial dilution.
+- Description: Prepare a concentration series of the test substance by serial dilution.
 - Parameters:
-    solute: test substance to be diluted (optional; use 'test substance' when it is not specified),
+    solute: test substance to be diluted (optional; use 'test substance' if unspecified),
     diluent: solution used for serial dilution
 
 7. add_reagent_to_plate
-- Description: Dispense a specified reagent into each well of a multiwell plate using a pipette.
+- Description: Dispense a specified liquid into each well of a multiwell plate using a pipette.
 - Parameters:
-    reagent: reagent or solution to be added,
+    reagent: liquid to be added,
     plate: destination multiwell plate,
-    volume: volume of reagent dispensed into each well
+    volume: volume dispensed into each well
 
 8. measure_cell_viability
 - Description: Measure absorbance at a specified wavelength using a microplate reader and calculate cell viability.
 - Parameters:
-    object: sample or multiwell plate to be measured,
+    object: object to be measured,
     wavelength: measurement wavelength
 
 9. count_cells_trypan_blue
-- Description: Perform viable-cell counting using the trypan blue exclusion method.
+- Description: Perform viable cell counting using trypan blue exclusion.
 - Parameters:
-    source: container holding the cell suspension to be counted
+    source: container holding the cell suspension
 
 10. filter_cell_suspension
-- Description: Filter a cell suspension through a specified mesh or cell strainer, collect the filtrate in a target container.
+- Description: Pass a cell suspension through a mesh filter to remove larger tissue fragments and collect the filtrate in the target container.
 - Parameters:
     source: container holding the cell suspension,
-    filter_tool: type of mesh or cell strainer used for filtration,
+    filter_tool: type of mesh filter used for filtration,
+    support_tool: funnel supporting the mesh filter,
     target: container receiving the filtered cell suspension
 
 11. cut_in_piece
-- Description: Cut the specified tissue into small fragments.
+- Description: Cut the specified tissue into small pieces.
 - Parameters:
     target: tissue to be cut,
-    volume: volume of each resulting tissue fragment
+    volume: volume of each resulting tissue fragment (optional),
+    tool: cutting tool specified in the original protocol (optional)
+
+12. prepare_gel_samples
+- Description: In sample order, dispense each DNA sample and the loading dye onto a separate spot on the laid-out Parafilm and mix by pipetting up and down.
+- Parameters:
+    samples: set of DNA samples to be prepared,
+    sample_volume: volume of DNA sample used for each preparation, including the unit,
+    dye: loading dye,
+    dye_volume: volume of loading dye added to each sample, including the unit
+
+13. load_gel_samples
+- Description: Load the sample mixtures into the gel wells in the order in which they were prepared, one mixture per well.
+- Parameters:
+    samples: set of prepared DNA sample mixtures,
+    volume: volume loaded into each well, including the unit

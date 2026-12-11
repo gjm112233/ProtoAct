@@ -1,0 +1,11 @@
+Initial state: A large, fresh leaf has been obtained from a 2–3-week-old Arabidopsis plant.
+
+(1) Add 400 µL of Edwards extraction buffer to a 1.5 mL microcentrifuge tube. Place the leaf in the tube and grind it in the buffer with a pestle. Vortex for 5 s.
+
+(2) Centrifuge the homogenate at 16,000 rpm for 2 min. Aspirate 300 µL of supernatant and transfer it to another microcentrifuge tube.
+
+(3) Add 300 µL of isopropanol to the tube containing the supernatant. Mix and let it stand at room temperature for 2 min.
+
+(4) Centrifuge the mixture at 13,000 rpm for 5 min to pellet the DNA at the bottom of the tube. Remove the supernatant, wash the pellet with 200 µL of 70% ethanol, and remove the ethanol wash.
+
+(5) Add 100 µL of distilled water to the tube and resuspend the DNA pellet. Close the tube cap tightly and store the resulting DNA solution in a −20°C freezer.

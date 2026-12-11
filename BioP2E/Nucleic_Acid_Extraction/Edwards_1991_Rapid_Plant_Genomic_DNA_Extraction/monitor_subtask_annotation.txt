@@ -1,0 +1,48 @@
+Monitor Condition: A fresh plant leaf, a microcentrifuge tube, and a waste bin are available.
+Subtask 1: Place the leaf over the opening of the centrifuge tube.
+Subtask 2: Close the centrifuge tube cap.
+Subtask 3: Discard the leaf tissue remaining outside the centrifuge tube in the waste bin.
+Subtask 4: Open the centrifuge tube cap.
+
+Monitor Condition: A leaf disc is visible inside the centrifuge tube. A disposable grinding rod is available.
+Subtask 5: Grind the leaf disc inside the centrifuge tube with the disposable grinding rod.
+
+Monitor Condition: The leaf disc in the centrifuge tube has been ground. Edwards extraction buffer and a vortex mixer are available.
+Subtask 6: Replace the pipette tip. Use the pipette to aspirate 400 µL of Edwards extraction buffer and dispense it into the centrifuge tube.
+Subtask 7: Close the centrifuge tube cap tightly.
+Subtask 8: Place the centrifuge tube in the vortex mixer.
+Subtask 9: Set the vortex mixer operating time to 5 s.
+Subtask 10: Start the vortex mixer.
+
+Monitor Condition: The vortex mixer has run for 5 s.
+Subtask 11: Remove the centrifuge tube from the vortex mixer and place it securely in the workspace.
+Subtask 12: Place the centrifuge tube into a rotor slot in the centrifuge.
+Subtask 13: Set the centrifuge to 13,000 rpm for 1 min using the control panel.
+Subtask 14: Start the centrifuge.
+
+Monitor Condition: The centrifuge has run for 1 min. Another microcentrifuge tube is available for use as the precipitation tube.
+Subtask 15: Remove the centrifuge tube from the centrifuge and place it securely in the workspace.
+Subtask 16: Open the centrifuge tube cap.
+Subtask 17: Replace the pipette tip. Aspirate 300 µL of supernatant from the centrifuge tube and dispense it into the precipitation tube.
+
+Monitor Condition: The precipitation tube contains 300 µL of supernatant. Isopropanol is available.
+Subtask 18: Replace the pipette tip. Aspirate 300 µL of isopropanol and dispense it into the precipitation tube.
+Subtask 19: Close the precipitation tube cap tightly.
+Subtask 20: Gently shake the precipitation tube to mix the supernatant and isopropanol.
+
+Monitor Condition: The mixture has stood at room temperature for 2 min.
+Subtask 21: Place the precipitation tube into a rotor slot in the centrifuge.
+Subtask 22: Set the centrifuge to 13,000 rpm for 5 min using the control panel.
+Subtask 23: Start the centrifuge.
+
+Monitor Condition: The centrifuge has run for 5 min. A liquid waste container is available.
+Subtask 24: Remove the precipitation tube from the centrifuge and place it securely in the workspace.
+Subtask 25: Open the precipitation tube cap.
+Subtask 26: Use a pipette to aspirate the supernatant from the precipitation tube and dispense it into the liquid waste container.
+
+Monitor Condition: Most of the supernatant has been removed and the DNA pellet remains at the bottom of the precipitation tube. 1× TE buffer is available.
+Subtask 27: Replace the pipette tip. Aspirate 100 µL of 1× TE buffer and dispense it into the precipitation tube.
+Subtask 28: Gently pipette up and down to dissolve the DNA pellet in the 1× TE buffer.
+Subtask 29: Close the precipitation tube cap tightly.
+Subtask 30: Place the precipitation tube in the refrigerator.
+Subtask 31: Set the refrigerator temperature to 4°C.

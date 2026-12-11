@@ -1,0 +1,22 @@
+Monitor Condition: A fresh Arabidopsis leaf sample weighing 3–5 mg, a 1.5 mL microcentrifuge tube, and extraction buffer prepared by mixing Edwards solution and TE buffer at a 1:9 ratio are available.
+Subtask 1: Place the leaf sample in the 1.5 mL microcentrifuge tube.
+Subtask 2: Use a pipette to aspirate 200 µL of extraction buffer and dispense it into the centrifuge tube.
+
+Monitor Condition: A plastic grinding rod is available.
+Subtask 3: Use the plastic grinding rod to press and grind the leaf against the wall of the centrifuge tube.
+
+Monitor Condition: The liquid in the centrifuge tube is clear green, and leaf debris is visible in the tube.
+Subtask 4: Close the centrifuge tube cap tightly.
+Subtask 5: Place the centrifuge tube in a rotor slot in the centrifuge.
+Subtask 6: Set the centrifuge to 14,000 rpm for 5 min using the control panel.
+Subtask 7: Start the centrifuge.
+
+Monitor Condition: The centrifuge has run for 5 min. A clean microcentrifuge tube is available for use as the storage tube.
+Subtask 8: Remove the centrifuge tube from the centrifuge and place it securely in the workspace.
+Subtask 9: Open the centrifuge tube cap.
+Subtask 10: Replace the pipette tip and transfer the supernatant from the centrifuge tube to the storage tube.
+
+Monitor Condition: The supernatant has been transferred to the storage tube.
+Subtask 11: Close the storage tube cap tightly.
+Subtask 12: Place the storage tube in the freezer.
+Subtask 13: Set the freezer temperature to −20°C.

@@ -1,0 +1,9 @@
+Initial state: A fresh Arabidopsis leaf sample weighing 3–5 mg is available. The extraction buffer has been prepared by mixing Edwards solution with TE buffer at a 1:9 volume ratio.
+
+(1) Place the leaf sample in a 1.5 mL microcentrifuge tube and add 200 µL of extraction buffer.
+
+(2) Use a plastic grinding rod to press and grind the leaf against the tube wall until the liquid is clear green. Leaf debris should still be visible in the tube.
+
+(3) Centrifuge the tube at 14,000 rpm for 5 min. Transfer the supernatant to a clean microcentrifuge tube, taking care to leave the debris at the bottom behind.
+
+(4) Close the tube cap tightly and store the resulting crude DNA extract in a −20°C freezer.

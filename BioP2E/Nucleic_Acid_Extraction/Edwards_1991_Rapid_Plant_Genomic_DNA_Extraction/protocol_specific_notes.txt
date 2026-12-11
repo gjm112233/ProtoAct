@@ -1,0 +1,6 @@
+1. In Step (1), place the leaf over the centrifuge tube opening. Closing the cap punches out a leaf disc, so the cap-closing subtask includes this operation. After closing the cap, remove the remaining leaf tissue from outside the tube, then open the cap. Grind the disc with a disposable grinding rod after confirming that the disc is inside the tube.
+2. Close the centrifuge tube cap before placing the tube in the vortex mixer.
+3. In Step (3), the second microcentrifuge tube can be called the "precipitation tube."
+4. In Step (4), interpret mixing as closing the tube cap tightly and then gently shaking the tube.
+5. In Step (5), after adding 100 µL of 1× TE buffer, include a subtask for gently pipetting up and down to dissolve the pellet.
+6. In Step (5), describe storage in this order: close the precipitation tube cap tightly, place the tube in the refrigerator, and set the temperature to 4°C.

@@ -1,0 +1,120 @@
+{
+  "stages": [
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "one fresh plant leaf, centrifuge tube, solid waste container"}
+      ],
+      "subtasks": [
+        {"action": "pick_and_place", "object": "plant leaf", "place": "above the rim of the centrifuge tube"},
+        {"action": "close_lid", "object": "centrifuge tube"},
+        {"action": "transfer", "object": "remaining leaf tissue", "source": "outside the centrifuge tube", "target": "solid waste container"},
+        {"action": "open_lid", "object": "centrifuge tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "one leaf disc remains in the centrifuge tube"},
+        {"type": "resource_ready", "prepare": "disposable grinding rod"}
+      ],
+      "subtasks": [
+        {"action": "grind_tissue", "target": "leaf disc", "tool": "disposable grinding rod", "container": "centrifuge tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the leaf disc in centrifuge tube has been ground up"},
+        {"type": "resource_ready", "prepare": "Edwards extraction buffer, vortex mixer"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "Edwards extraction buffer", "amount": "400μL"},
+        {"action": "dispense", "place": "centrifuge tube", "amount": "400μL"},
+        {"action": "close_lid", "object": "centrifuge tube"},
+        {"action": "put_into_device", "device": "vortex mixer", "object": "centrifuge tube"},
+        {"action": "set_device", "device": "vortex mixer", "time": "5s"},
+        {"action": "start_device", "device": "vortex mixer"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "5s", "device": "vortex mixer"}
+      ],
+      "subtasks": [
+        {"action": "take_out_device", "device": "vortex mixer", "object": "centrifuge tube"},
+        {"action": "put_into_centrifuge", "object": "centrifuge tube"},
+        {"action": "set_centrifuge", "speed": "13000r/min", "time": "1min"},
+        {"action": "start_device", "device": "centrifuge"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "1min", "device": "centrifuge"},
+        {"type": "resource_ready", "prepare": "another microcentrifuge tube as the precipitation tube"}
+      ],
+      "subtasks": [
+        {"action": "take_out_centrifuge", "object": "centrifuge tube"},
+        {"action": "open_lid", "object": "centrifuge tube"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "supernatant", "amount": "300μL", "source": "centrifuge tube"},
+        {"action": "dispense", "place": "precipitation tube", "amount": "300μL"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the precipitation tube contains the transferred 300μL of supernatant"},
+        {"type": "resource_ready", "prepare": "isopropanol"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "isopropanol", "amount": "300μL"},
+        {"action": "dispense", "place": "precipitation tube", "amount": "300μL"},
+        {"action": "close_lid", "object": "precipitation tube"},
+        {"action": "shake", "object": "precipitation tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "2min"}
+      ],
+      "subtasks": [
+        {"action": "put_into_centrifuge", "object": "precipitation tube"},
+        {"action": "set_centrifuge", "speed": "13000r/min", "time": "5min"},
+        {"action": "start_device", "device": "centrifuge"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "5min", "device": "centrifuge"},
+        {"type": "resource_ready", "prepare": "liquid waste container"}
+      ],
+      "subtasks": [
+        {"action": "take_out_centrifuge", "object": "precipitation tube"},
+        {"action": "open_lid", "object": "precipitation tube"},
+        {"action": "discard_supernatant", "object": "precipitation tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the supernatant has been almost completely removed, the DNA pellet remains at the bottom of the precipitation tube"},
+        {"type": "resource_ready", "prepare": "1× TE buffer"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "1× TE buffer", "amount": "100μL"},
+        {"action": "dispense", "place": "precipitation tube", "amount": "100μL"},
+        {"action": "resuspension", "object": "precipitation tube"},
+        {"action": "close_lid", "object": "precipitation tube"},
+        {"action": "put_into_device", "device": "refrigerator", "object": "precipitation tube"},
+        {"action": "set_device", "device": "refrigerator", "temp": "4℃"}
+      ]
+    }
+  ]
+}

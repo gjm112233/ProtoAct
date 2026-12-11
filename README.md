@@ -38,6 +38,17 @@ The project is intended for protocol interpretation experiments in biological la
 `-- docs/images/                  # README screenshots
 ```
 
+## BioP2E Dataset
+
+The [BioP2E dataset](BioP2E/) contains 35 annotated protocols across four domains:
+
+- [Cell culture](BioP2E/Cell_Culture/): 26 protocols
+- [PCR](BioP2E/PCR/): 3 protocols
+- [Nucleic acid extraction](BioP2E/Nucleic_Acid_Extraction/): 3 protocols
+- [Agarose gel electrophoresis](BioP2E/Agarose_Gel_Electrophoresis/): 3 protocols
+
+Each protocol directory contains the original procedure (`original_protocol.txt`), manually annotated monitor conditions and subtasks (`monitor_subtask_annotation.txt`), protocol-specific notes (`protocol_specific_notes.txt`), and the ground-truth JSON action sequence (`action_function_annotation.json`).
+
 ## Installation
 
 ProtoAct is a Python project. Python 3.10 or later is recommended.
@@ -109,6 +120,17 @@ data/upload_knowledge_database/
 Uploaded content is split and stored in the local Chroma database under `chroma_db/`. ProtoAct records the MD5 hash of each uploaded file in `md5.text`, so the same file content is not inserted repeatedly.
 
 ![Uploading a reference txt file](docs/images/upload-reference-file.png)
+
+### Additional Reference Files
+
+The following English reference files pair an original procedure with its manual parsing result and can be uploaded through the reference-upload application:
+
+- [Earlham plant rbcL PCR, stage 1](data/upload_knowledge_database/Earlham_Institute_Plant_rbcL_PCR_Stage_1.txt): DNA extraction from the plant leaf.
+- [Earlham plant rbcL PCR, stage 2](data/upload_knowledge_database/Earlham_Institute_Plant_rbcL_PCR_Stage_2.txt): rbcL PCR.
+- [TAIR one-step Arabidopsis DNA extraction](data/upload_knowledge_database/TAIR_Kasajima_One_Step_Arabidopsis_DNA_Extraction.txt).
+- [UCSC 1% agarose gel electrophoresis](data/upload_knowledge_database/UCSC_iGEM_1pct_Agarose_Gel_Electrophoresis.txt).
+
+The Earlham reference is split into two upload files and retains continuous subtask numbering. The [dataset version](BioP2E/PCR/Earlham_Institute_Plant_rbcL/) keeps both stages together.
 
 ## Step 2: Parse Biological Protocols
 
@@ -198,3 +220,25 @@ Results are appended to the corresponding Excel files in:
 ```text
 evaluation/result/
 ```
+
+### Aggregate Metrics by Model
+
+First, run the JSON evaluation scripts above for the model and experiments you want to evaluate. Set `model_name` in each script's `new_row` to the model being evaluated and use the same name across scripts. Each evaluation appends per-experiment results to an Excel workbook in `evaluation/result/`.
+
+Once the workbooks contain results, run the aggregation scripts from `evaluation/`:
+
+```bash
+python compute_precision_recall.py
+python compute_bleu.py
+python compute_scibertscore.py
+python compute_avgLdn.py
+```
+
+| Aggregation script | JSON evaluation script | Default input workbook |
+| --- | --- | --- |
+| [`compute_precision_recall.py`](evaluation/compute_precision_recall.py) | `json_precision_recall.py` | `precision_recall_action.xlsx` |
+| [`compute_bleu.py`](evaluation/compute_bleu.py) | `json_bleu.py` | `bleu_action.xlsx` |
+| [`compute_scibertscore.py`](evaluation/compute_scibertscore.py) | `json_sciBert.py` | `scibert_action.xlsx` |
+| [`compute_avgLdn.py`](evaluation/compute_avgLdn.py) | `json_levenshtein.py` | `Ldn.xlsx` |
+
+Each script groups the workbook rows by `model_name` and prints one summary row per model. Precision, recall, and F1 are calculated from each model's total TP, FP, and FN counts. BLEU and SciBERTScore divide the summed parameter scores by the total parameter count. Normalized Levenshtein distance divides the total edit distance by the total ground-truth action count.

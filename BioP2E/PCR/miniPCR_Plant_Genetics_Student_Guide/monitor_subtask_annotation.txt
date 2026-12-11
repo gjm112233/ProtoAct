@@ -1,0 +1,43 @@
+Monitor Condition: A plant leaf has been selected for testing. A 0.2 mL PCR tube for use as the extraction tube, a marker, DPX buffer, and a waste container are available.
+Subtask 1: Mark the sample ID on the body of the extraction tube.
+Subtask 2: Use a pipette to aspirate 50 µL of DPX buffer and dispense it into the extraction tube.
+Subtask 3: Place the leaf over the opening of the extraction tube.
+Subtask 4: Close the extraction tube cap to pinch off a small piece of the leaf between the cap and the rim.
+Subtask 5: Discard the leaf tissue remaining outside the tube in the waste container.
+
+Monitor Condition: A small piece of leaf tissue remains in the extraction tube. A pipette tip is available.
+Subtask 6: Open the extraction tube cap.
+Subtask 7: Use the pipette tip to crush and grind the leaf tissue inside the extraction tube.
+
+Monitor Condition: The leaf tissue is visibly broken up and the liquid in the extraction tube has turned green or cloudy. A water bath is available.
+Subtask 8: Close the extraction tube cap tightly.
+Subtask 9: Place the extraction tube securely in the water bath.
+Subtask 10: Set the water bath temperature to 95°C and the operating time to 10 min.
+Subtask 11: Start the water bath.
+
+Monitor Condition: The water bath has completed the 10-min run. A PCR tube rack is available.
+Subtask 12: Remove the extraction tube from the water bath and place it securely in the rack.
+
+Monitor Condition: Another 0.2 mL PCR tube for use as the reaction tube, a marker, Plant Lab primer mix, and 5× EZ PCR Master Mix are available.
+Subtask 13: Mark the sample ID near the top of the reaction tube body.
+Subtask 14: Replace the pipette tip. Aspirate 18 µL of Plant Lab primer mix and dispense it into the reaction tube.
+Subtask 15: Replace the pipette tip. Aspirate 5 µL of 5× EZ PCR Master Mix and dispense it into the reaction tube.
+Subtask 16: Open the extraction tube cap.
+Subtask 17: Replace the pipette tip. Aspirate 2 µL of plant DNA extract from the extraction tube and dispense it into the reaction tube.
+Subtask 18: Close the reaction tube cap tightly.
+Subtask 19: Gently shake the reaction tube to mix the reaction solution.
+
+Monitor Condition: The 25 µL reaction solution in the reaction tube has been mixed. A thermal cycler is available.
+Subtask 20: Place the reaction tube into a well of the thermal cycler block.
+Subtask 21: Close the heated lid of the thermal cycler.
+Subtask 22: Set the thermal cycler control panel to 94°C for 60 s.
+Subtask 23: Set the thermal cycler control panel to 94°C for 15 s.
+Subtask 24: Set the thermal cycler control panel to 58°C for 15 s.
+Subtask 25: Set the thermal cycler control panel to 72°C for 15 s.
+Subtask 26: Repeat Subtasks 23–25 for a total of 30 cycles.
+Subtask 27: Set the thermal cycler control panel to 72°C for 60 s.
+Subtask 28: Start the thermal cycler.
+
+Monitor Condition: The thermal cycler has completed the 24 min 30 s run. A PCR tube rack is available.
+Subtask 29: Open the heated lid of the thermal cycler.
+Subtask 30: Remove the reaction tube from the thermal cycler and place it securely in the PCR tube rack.

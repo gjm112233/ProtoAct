@@ -1,0 +1,15 @@
+Initial state: DNA samples, a 100 bp DNA ladder, and GelRed loading dye mix are available.
+
+(1) Weigh out 0.2 g of agarose, place it in a microwave-safe flask, and add 20 mL of 0.5× TBE buffer. Heat in a microwave oven for 1 min. Remove and gently swirl the flask, then confirm that the liquid is clear and contains no visible agarose particles. Set the flask on a workbench to cool for 5 min.
+
+(2) Pour the agarose solution into the gel casting tray and insert the comb. Let the gel set at room temperature for 30 min.
+
+(3) Lift the comb straight out of the gel. Place the gel and tray together in the electrophoresis tank with the wells near the black negative electrode. Add 0.5× TBE buffer to the tank up to the red fill line.
+
+(4) On Parafilm, mix 3 µL of the 100 bp DNA ladder with 3 µL of GelRed loading dye mix by pipetting up and down. Mix 3 µL of each DNA sample separately with 3 µL of GelRed loading dye mix by pipetting up and down.
+
+(5) Use a pipette to load 6 µL of the DNA ladder mixture into the first well. Load 6 µL of each DNA sample mixture into the remaining wells in order, one sample per well.
+
+(6) Close the lid of the electrophoresis tank and connect the electrode leads to their corresponding terminals on the power supply. Set the voltage to 100 V on the control panel, start the run, and run for 30 min.
+
+(7) Turn off the electrophoresis power supply, disconnect the electrode leads, and open the tank lid. Remove the tray and transfer the gel to the imaging platform of the gel imager. Close the imaging chamber door and press the capture button on the control panel to acquire a band image.

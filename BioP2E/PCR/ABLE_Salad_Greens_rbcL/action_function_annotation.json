@@ -1,0 +1,158 @@
+{
+  "stages": [
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "one salad greens leaf to be tested, single-hole punch, 1.2mL centrifuge tube, marker, forceps"}
+      ],
+      "subtasks": [
+        {"action": "cut_in_piece", "target": "one leaf disc from the salad greens leaf", "tool": "single-hole punch"},
+        {"action": "label_object", "object": "1.2mL centrifuge tube body", "text": "sample ID"},
+        {"action": "transfer", "object": "leaf disc", "source": "leaf punching area", "target": "1.2mL centrifuge tube", "tool": "forceps"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "Extract-N-Amp Plant PCR kit extraction solution, water bath"}
+      ],
+      "subtasks": [
+        {"action": "aspirate", "object": "Extract-N-Amp Plant PCR kit extraction solution", "amount": "100μL"},
+        {"action": "dispense", "place": "1.2mL centrifuge tube", "amount": "100μL"},
+        {"action": "shake", "object": "1.2mL centrifuge tube"},
+        {"action": "close_lid", "object": "1.2mL centrifuge tube"},
+        {"action": "put_into_device", "device": "water bath", "object": "1.2mL centrifuge tube"},
+        {"action": "set_device", "device": "water bath", "temp": "95℃", "time": "10min"},
+        {"action": "start_device", "device": "water bath"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "10min", "device": "water bath"},
+        {"type": "resource_ready", "prepare": "Extract-N-Amp Plant PCR kit dilution solution, vortex mixer, centrifuge tube rack"}
+      ],
+      "subtasks": [
+        {"action": "take_out_device", "device": "water bath", "object": "1.2mL centrifuge tube", "place": "centrifuge tube rack"},
+        {"action": "open_lid", "object": "1.2mL centrifuge tube"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "Extract-N-Amp Plant PCR kit dilution solution", "amount": "100μL"},
+        {"action": "dispense", "place": "1.2mL centrifuge tube", "amount": "100μL"},
+        {"action": "close_lid", "object": "1.2mL centrifuge tube"},
+        {"action": "put_into_device", "device": "vortex mixer", "object": "1.2mL centrifuge tube"},
+        {"action": "start_device", "device": "vortex mixer"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "device_state", "device": "vortex mixer", "state": "finished"}
+      ],
+      "subtasks": [
+        {"action": "take_out_device", "device": "vortex mixer", "object": "1.2mL centrifuge tube"},
+        {"action": "put_into_device", "device": "refrigerator", "object": "1.2mL centrifuge tube"},
+        {"action": "set_device", "device": "refrigerator", "temp": "5℃"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "two 0.2mL PCR tubes, marker, chilled tube rack"}
+      ],
+      "subtasks": [
+        {"action": "label_object", "object": "sample PCR tube body", "text": "sample ID"},
+        {"action": "label_object", "object": "negative control PCR tube body", "text": "negative control"},
+        {"action": "take_out_device", "device": "refrigerator", "object": "1.2mL centrifuge tube", "place": "chilled tube rack"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "sample PCR tube is labeled with sample ID"},
+        {"type": "resource_ready", "prepare": "nuclease-free water, PCR ReadyMix, 1.0μM rbcLa forward and reverse primer mix, 1.0μM plant internal control forward and reverse primer mix"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "nuclease-free water", "amount": "4μL"},
+        {"action": "dispense", "place": "sample PCR tube", "amount": "4μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "PCR ReadyMix", "amount": "10μL"},
+        {"action": "dispense", "place": "sample PCR tube", "amount": "10μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "1.0μM rbcLa forward and reverse primer mix", "amount": "1μL"},
+        {"action": "dispense", "place": "sample PCR tube", "amount": "1μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "1.0μM plant internal control forward and reverse primer mix", "amount": "1μL"},
+        {"action": "dispense", "place": "sample PCR tube", "amount": "1μL"},
+        {"action": "open_lid", "object": "1.2mL centrifuge tube"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "leaf disc DNA extract", "amount": "4μL", "source": "1.2mL centrifuge tube"},
+        {"action": "dispense", "place": "sample PCR tube", "amount": "4μL"},
+        {"action": "resuspension", "object": "sample PCR tube"},
+        {"action": "close_lid", "object": "sample PCR tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "negative control PCR tube is labeled with negative control"},
+        {"type": "resource_ready", "prepare": "nuclease-free water, PCR ReadyMix, rbcLa forward and reverse primer mix, plant internal control forward and reverse primer mix"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "nuclease-free water", "amount": "4μL"},
+        {"action": "dispense", "place": "negative control PCR tube", "amount": "4μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "PCR ReadyMix", "amount": "10μL"},
+        {"action": "dispense", "place": "negative control PCR tube", "amount": "10μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "1.0μM rbcLa forward and reverse primer mix", "amount": "1μL"},
+        {"action": "dispense", "place": "negative control PCR tube", "amount": "1μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "1.0μM plant internal control forward and reverse primer mix", "amount": "1μL"},
+        {"action": "dispense", "place": "negative control PCR tube", "amount": "1μL"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "nuclease-free water", "amount": "4μL"},
+        {"action": "dispense", "place": "negative control PCR tube", "amount": "4μL"},
+        {"action": "resuspension", "object": "negative control PCR tube"},
+        {"action": "close_lid", "object": "negative control PCR tube"},
+        {"action": "put_into_centrifuge", "object": "sample PCR tube"},
+        {"action": "put_into_centrifuge", "object": "negative control PCR tube"},
+        {"action": "set_centrifuge", "speed": "10000r/min", "time": "2min"},
+        {"action": "start_device", "device": "centrifuge"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "2min", "device": "centrifuge"},
+        {"type": "resource_ready", "prepare": "PCR machine"}
+      ],
+      "subtasks": [
+        {"action": "take_out_centrifuge", "object": "sample PCR tube"},
+        {"action": "take_out_centrifuge", "object": "negative control PCR tube"},
+        {"action": "put_into_device", "device": "PCR machine", "object": "sample PCR tube"},
+        {"action": "put_into_device", "device": "PCR machine", "object": "negative control PCR tube"},
+        {"action": "close_lid", "object": "PCR machine"},
+        {"action": "set_device", "device": "PCR machine", "temp": "94℃", "time": "3min"},
+        {"action": "set_device", "device": "PCR machine", "temp": "94℃", "time": "30s"},
+        {"action": "set_device", "device": "PCR machine", "temp": "62℃", "time": "30s"},
+        {"action": "set_device", "device": "PCR machine", "temp": "72℃", "time": "30s"},
+        {"action": "repeat", "back": "3", "count": "29"},
+        {"action": "set_device", "device": "PCR machine", "temp": "72℃", "time": "10min"},
+        {"action": "start_device", "device": "PCR machine"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "58min", "device": "PCR machine"},
+        {"type": "resource_ready", "prepare": "PCR tube rack"}
+      ],
+      "subtasks": [
+        {"action": "open_lid", "object": "PCR machine"},
+        {"action": "take_out_device", "device": "PCR machine", "object": "sample PCR tube", "place": "PCR tube rack"},
+        {"action": "take_out_device", "device": "PCR machine", "object": "negative control PCR tube", "place": "PCR tube rack"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "stages": [
+    {
+      "monitor": [
+        {"type": "resource_ready", "prepare": "one fresh large leaf from a 2–3-week-old Arabidopsis plant, 1.5mL centrifuge tube, Edwards extraction buffer, pestle, vortex mixer"}
+      ],
+      "subtasks": [
+        {"action": "aspirate", "object": "Edwards extraction buffer", "amount": "400μL"},
+        {"action": "dispense", "place": "centrifuge tube", "amount": "400μL"},
+        {"action": "pick_and_place", "object": "Arabidopsis leaf", "place": "centrifuge tube"},
+        {"action": "grind_tissue", "target": "Arabidopsis leaf", "tool": "pestle", "container": "centrifuge tube"},
+        {"action": "close_lid", "object": "centrifuge tube"},
+        {"action": "put_into_device", "device": "vortex mixer", "object": "centrifuge tube"},
+        {"action": "set_device", "device": "vortex mixer", "time": "5s"},
+        {"action": "start_device", "device": "vortex mixer"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "5s", "device": "vortex mixer"}
+      ],
+      "subtasks": [
+        {"action": "take_out_device", "device": "vortex mixer", "object": "centrifuge tube"},
+        {"action": "put_into_centrifuge", "object": "centrifuge tube"},
+        {"action": "set_centrifuge", "speed": "16000r/min", "time": "2min"},
+        {"action": "start_device", "device": "centrifuge"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "2min", "device": "centrifuge"},
+        {"type": "resource_ready", "prepare": "another microcentrifuge tube as the precipitation tube"}
+      ],
+      "subtasks": [
+        {"action": "take_out_centrifuge", "object": "centrifuge tube"},
+        {"action": "open_lid", "object": "centrifuge tube"},
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "supernatant", "amount": "300μL", "source": "centrifuge tube"},
+        {"action": "dispense", "place": "precipitation tube", "amount": "300μL"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the precipitation tube contains the transferred 300μL of supernatant"},
+        {"type": "resource_ready", "prepare": "isopropanol"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "isopropanol", "amount": "300μL"},
+        {"action": "dispense", "place": "precipitation tube", "amount": "300μL"},
+        {"action": "close_lid", "object": "precipitation tube"},
+        {"action": "shake", "object": "precipitation tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "2min"}
+      ],
+      "subtasks": [
+        {"action": "put_into_centrifuge", "object": "precipitation tube"},
+        {"action": "set_centrifuge", "speed": "13000r/min", "time": "5min"},
+        {"action": "start_device", "device": "centrifuge"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "wait_time", "time": "5min", "device": "centrifuge"},
+        {"type": "resource_ready", "prepare": "liquid waste container"}
+      ],
+      "subtasks": [
+        {"action": "take_out_centrifuge", "object": "precipitation tube"},
+        {"action": "open_lid", "object": "precipitation tube"},
+        {"action": "discard_supernatant", "object": "precipitation tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the supernatant has been almost completely removed, the DNA pellet remains at the bottom of the precipitation tube"},
+        {"type": "resource_ready", "prepare": "70% ethanol"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "70% ethanol", "amount": "200μL"},
+        {"action": "dispense", "place": "precipitation tube", "amount": "200μL"},
+        {"action": "shake", "object": "precipitation tube"},
+        {"action": "discard_medium", "object": "precipitation tube"}
+      ]
+    },
+
+    {
+      "monitor": [
+        {"type": "visual_state", "observe": "the ethanol wash liquid has been almost completely removed from the precipitation tube"},
+        {"type": "resource_ready", "prepare": "distilled water"}
+      ],
+      "subtasks": [
+        {"action": "replace_pipette_tip"},
+        {"action": "aspirate", "object": "distilled water", "amount": "100μL"},
+        {"action": "dispense", "place": "precipitation tube", "amount": "100μL"},
+        {"action": "resuspension", "object": "precipitation tube"},
+        {"action": "close_lid", "object": "precipitation tube"},
+        {"action": "put_into_device", "device": "refrigerator", "object": "precipitation tube"},
+        {"action": "set_device", "device": "refrigerator", "temp": "-20℃"}
+      ]
+    }
+  ]
+}

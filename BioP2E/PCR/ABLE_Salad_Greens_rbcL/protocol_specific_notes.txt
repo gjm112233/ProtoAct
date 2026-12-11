@@ -1,0 +1,5 @@
+1. In Step (2), "so that the Extraction Solution covers the leaf disc" can be mapped to gently swirling the centrifuge tube.
+2. In Steps (2)–(3), split the water bath operation into placing the centrifuge tube in the bath, setting the operating parameters, and starting the bath. Remove the tube when the run is complete. After adding the Dilution Solution and closing the cap tightly, include placing the centrifuge tube in the vortex mixer, starting the mixer, and removing the tube. Put completion of the run in a monitor condition.
+3. In Step (4), include placing the centrifuge tube in the refrigerator and setting the temperature to 5°C.
+4. In Step (6), open the cap of the centrifuge tube before aspirating the leaf-disc DNA extract.
+5. In Step (9), after placing both tubes in the thermal cycler and closing the heated lid, enter the settings in the order given in the original protocol. Use "Repeat Subtasks X–Y for a total of N cycles" to represent all 30 cycles of 94°C, 62°C, and 72°C for 30 s each, in that order. After the cycling block, set the final extension to 72°C for 10 min. Start the thermal cycler after all settings have been entered.

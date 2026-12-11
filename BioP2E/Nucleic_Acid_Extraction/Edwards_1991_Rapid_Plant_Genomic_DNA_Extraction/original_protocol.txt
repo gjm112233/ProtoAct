@@ -1,0 +1,11 @@
+Initial state: A fresh plant leaf has been obtained.
+
+(1) Place the leaf over the opening of a microcentrifuge tube. Close the cap to punch out a leaf disc between the cap and the rim, leaving the disc inside the tube. Discard the rest of the leaf in the waste bin. Open the cap and grind the leaf disc directly in the tube with a disposable grinding rod.
+
+(2) Add 400 µL of Edwards extraction buffer to the centrifuge tube and vortex for 5 s.
+
+(3) Centrifuge the mixture at 13,000 rpm for 1 min. Aspirate 300 µL of supernatant and transfer it to another microcentrifuge tube.
+
+(4) Add 300 µL of isopropanol to the tube containing the supernatant. Mix and let it stand at room temperature for 2 min. Centrifuge at 13,000 rpm for 5 min to pellet the DNA at the bottom of the tube.
+
+(5) Remove the supernatant. Add 100 µL of 1× TE buffer to dissolve the DNA pellet. Close the tube cap tightly and store the resulting DNA solution in a refrigerator at 4°C.

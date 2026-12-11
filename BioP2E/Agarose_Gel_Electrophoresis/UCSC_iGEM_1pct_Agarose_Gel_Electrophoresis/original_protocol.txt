@@ -1,0 +1,13 @@
+Initial state: DNA samples and a 1 kb Plus DNA ladder are available.
+
+(1) Weigh out 1 g of agarose, place it in a microwave-safe flask, and add 100 mL of 1× TBE buffer. Heat in a microwave oven for 60 s. Remove and gently swirl the flask, then confirm that the liquid is clear and contains no visible agarose particles. Set the flask on a workbench to cool for 5 min.
+
+(2) Add 3 µL of SYBR Safe nucleic acid stain to the flask and swirl gently to mix. Insert a comb into the gel casting tray, pour in the agarose solution, and let the gel set at room temperature for 30 min.
+
+(3) Lift the comb straight out of the gel. Place the gel and tray together in the electrophoresis tank with the wells near the black negative electrode. Slowly pour 1× TBE buffer along the inside wall of the tank until it covers the wells.
+
+(4) Load 6 µL of 1 kb Plus DNA ladder into the first well. On Parafilm, mix 5 µL of each DNA sample with 1 µL of loading dye by pipetting up and down. Load 6 µL of each mixture into the remaining wells in order, one sample per well.
+
+(5) Close the lid of the electrophoresis tank and connect the electrode leads to their corresponding terminals on the power supply. Set the voltage to 115 V on the control panel and start the run. Check through the lid that bubbles are forming in the buffer. Run for 60 min from the time the power supply is started.
+
+(6) Turn off the electrophoresis power supply, disconnect the electrode leads, and open the tank lid. Remove the tray and transfer the gel to the imaging platform of the gel imager. Close the imaging chamber door and press the capture button on the control panel to acquire a band image.
